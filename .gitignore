@@ -1,0 +1,12 @@
+# This repository holds the METHOD. Your data must never be committed.
+data/
+config/*
+!config/*.example.*
+*.mbox
+*.vcf
+*.ics
+*.db
+*.db-wal
+*.db-shm
+*.bak
+__pycache__/
