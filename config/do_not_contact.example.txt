@@ -1,0 +1,5 @@
+# People who must never appear in any contact list. Copy to do_not_contact.txt and edit.
+# One entry per line: an email address, or an exact full name.
+# A name seals EVERY record with that first+last name, so prefer addresses when a name is common.
+someone@example.net
+Firstname Lastname

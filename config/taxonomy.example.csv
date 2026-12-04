@@ -1,0 +1,14 @@
+keyword,tag,tag_type
+# Copy to taxonomy.csv and replace with the fields, employers and roles that matter in YOUR network.
+# keyword: lower-case text to look for.  tag: the label to apply.  tag_type: issue | role | funder
+# 'issue' rules search org + title + email domains + list memberships; other types search org + title only.
+# Use distinctive keywords: "union" also matches "credit union" and "reunion".
+sierra club,climate,issue
+350.org,climate,issue
+afl-cio,labor,issue
+teamster,labor,issue
+executive director,leadership,role
+chief of staff,leadership,role
+reporter,press,role
+editor,press,role
+program officer,funder:program-officer,funder

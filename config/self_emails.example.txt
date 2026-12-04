@@ -1,0 +1,6 @@
+# Every address YOU have ever sent mail from, one per line. Copy to self_emails.txt and edit.
+# Include old jobs, school accounts, aliases and "+tag" variants you actually used.
+# If one is missing, your own sent mail is filed as "received" and you become a contact
+# in your own database. When unsure, include it.
+you@example.com
+you@old-employer.example
